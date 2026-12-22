@@ -1,0 +1,2 @@
+Block,Condition,Epoch,Optimum,HighsAbsGap,LegacyOptimum,LegacyExitFlag,LegacyAbsGap,BelowOptimumExitHighs,BelowOptimumExitLegacy,Certified
+7,m50,8,19699,25,19699,1,0,-2,-2,1

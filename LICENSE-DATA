@@ -1,0 +1,26 @@
+Data licence
+
+The data in this repository are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Petar Ćurković and Tomislav Stipančić
+
+This licence covers:
+- all files in results/;
+- the instances random150, netgenC100, netgenC100k5 and netgenC100k2 in data/.
+
+You may share and adapt these data for any purpose. You must give
+appropriate credit (cite the article; see CITATION.cff), provide a link to
+the licence, and indicate if you made changes.
+
+This licence does not cover:
+- berlin52, kroA100, pr124, kroA200, lin318 and pcb442. These instances are
+  from TSPLIB (G. Reinelt, TSPLIB - A traveling salesman problem library,
+  ORSA Journal on Computing 3(4):376-384, 1991) and are included for
+  convenience.
+- Croatia100. It is from the Croatia-TSPLIB-compliant-Maps dataset
+  (https://doi.org/10.5281/zenodo.17587540), which is released under the
+  MIT License.
+
+The code (the .m files) is licensed under the MIT License; see LICENSE.

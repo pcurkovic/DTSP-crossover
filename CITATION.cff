@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Crossover operators for the dynamic TSP: code and data"
+type: software
+version: "1.0"
+authors:
+  - family-names: "Ćurković"
+    given-names: "Petar"
+    affiliation: "University of Zagreb, Faculty of Mechanical Engineering and Naval Architecture"
+  - family-names: "Stipančić"
+    given-names: "Tomislav"
+    affiliation: "University of Zagreb, Faculty of Mechanical Engineering and Naval Architecture"
+preferred-citation:
+  type: article
+  title: "Crossover Operators for the Dynamic Traveling Salesman Problem: A Controlled Comparison under Evaluation and Time Budgets"
+  authors:
+    - family-names: "Ćurković"
+      given-names: "Petar"
+    - family-names: "Stipančić"
+      given-names: "Tomislav"
+  status: submitted

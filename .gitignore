@@ -1,0 +1,8 @@
+# macOS and MATLAB autosave files
+.DS_Store
+*.asv
+
+# Large files written by the runs; the code regenerates them
+tracking.csv
+pilot_results.mat
+*shards*/
